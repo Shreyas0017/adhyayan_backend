@@ -1,0 +1,1 @@
+echo "18" > .platform/nodejs/node-version
